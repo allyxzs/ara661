@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara661
+          ./bin/ara661 --version
+          node --test tests/*.test.ts
+      - name: Demonstração determinística
+        run: ./bin/ara661 demo
+      - name: Detecção no exemplo
+        run: ./bin/ara661 detectar exemplo/itens.json
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara661 grafico > /tmp/ara661-grafico.svg
+          diff assets/grafico.svg /tmp/ara661-grafico.svg
