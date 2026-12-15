@@ -1,0 +1,51 @@
+{
+  "arquivos": [
+    {
+      "conteudo": "Relatório de janeiro: as vendas cresceram doze por cento, o estoque fechou equilibrado e a equipe entregou todas as metas do trimestre sem atrasos registrados.",
+      "nome": "relatorio-janeiro.txt"
+    },
+    {
+      "conteudo": "Relatório de janeiro: as vendas cresceram doze por cento, o estoque fechou equilibrado e a equipe entregou todas as metas do trimestre sem atrasos registrados.",
+      "nome": "copia/relatorio-janeiro (2).txt"
+    },
+    {
+      "conteudo": "Ata da reunião de segunda: decidimos lançar a nova página em março, revisar o orçamento de mídia toda sexta e contratar duas pessoas para o suporte ao cliente. A próxima reunião ficou marcada para a segunda seguinte, no mesmo horário, com a pauta enviada por e-mail na véspera para todo mundo ler com calma.",
+      "nome": "ata-reuniao-v1.txt"
+    },
+    {
+      "conteudo": "Ata da reunião de segunda: decidimos lançar a nova página em abril, revisar o orçamento de mídia toda sexta e contratar três pessoas para o suporte ao cliente. A próxima reunião ficou marcada para a segunda seguinte, no mesmo horário, com a pauta enviada por e-mail na véspera para todo mundo ler com calma.",
+      "nome": "ata-reuniao-v2.txt"
+    },
+    {
+      "conteudo": "Café, açúcar mascavo, papel toalha, detergente neutro, pilhas AA e um caderno pautado de capa dura para anotações da oficina.",
+      "nome": "lista-compras.txt"
+    }
+  ],
+  "contatos": [
+    {
+      "email": "ana.souza@exemplo.com",
+      "nome": "Ana Beatriz Souza",
+      "telefone": "+55 11 98765-4321"
+    },
+    {
+      "email": "ANA.SOUZA@exemplo.com",
+      "nome": "Ana B. Souza",
+      "telefone": "(11) 98765-4321"
+    },
+    {
+      "email": "mariana.lima@exemplo.com",
+      "nome": "Mariana Costa Lima",
+      "telefone": "11 97654-3210"
+    },
+    {
+      "email": "mari.costa@exemplo.org",
+      "nome": "Mariana Costa",
+      "telefone": "21 96543-2109"
+    },
+    {
+      "email": "carlos.mendes@exemplo.com",
+      "nome": "Carlos Mendes",
+      "telefone": "31 95432-1098"
+    }
+  ]
+}
